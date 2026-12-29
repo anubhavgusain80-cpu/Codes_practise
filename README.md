@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # LeetCode Solutions (C++)
 
 My collection of Data Structures and Algorithms practice solutions in C++.
@@ -18,4 +17,3 @@ My collection of Data Structures and Algorithms practice solutions in C++.
 =======
 # Codes_practise
 This repository is a home to my data structures and algorithm problems.
->>>>>>> 80d668ea85194158e87c05f7d52e7ce53f92c098
